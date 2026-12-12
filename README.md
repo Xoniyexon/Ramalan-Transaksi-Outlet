@@ -7,22 +7,6 @@ Dashboard Streamlit mendemonstrasikan perencanaan shift dengan ramalan transaksi
 
 Rata-rata per outlet memiliki MAE per jam terendah pada validasi, sehingga dipakai di halaman Rencana Shift. Halaman ini memakai hasil yang telah dihitung dalam notebook. Setiap minggu yang tersedia merupakan simulasi historis. Untuk peramalan periode baru, tambahkan data transaksi dan jalankan ulang proses peramalan dengan titik awal baru. Untuk mengonversi volume transaksi menjadi jumlah staf, dibutuhkan data kapasitas layanan.
 
-## Menjalankan di komputer sendiri
-
-Buka terminal di folder yang berisi `app.py`, lalu jalankan:
-
-```sh
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
-
-## Menerbitkan melalui Streamlit Community Cloud
-
-1. Unggah `app.py`, `dashboard_data.py`, `requirements.txt`, `.streamlit/config.toml`, dan seluruh folder `data/` ke satu repositori GitHub. Pertahankan struktur folder. Sertakan README sebagai panduan.
-2. Masuk ke [Streamlit Community Cloud](https://share.streamlit.io/), pilih **Create app**, dan pilih repositori serta branch yang berisi berkas aplikasi.
-3. Isi **Main file path** dengan `app.py`, lalu pilih **Deploy**.
-4. Setelah aplikasi terbuka, coba setiap outlet, pindah periode, unduh CSV, dan bandingkan salah satu model dengan data aktual. Salin URL `*.streamlit.app` aktif untuk pengumpulan Week 13.
-
 ## Data yang dipakai aplikasi
 
 - `data/forecast.csv` berisi aktual dan hasil peramalan transaksi per jam untuk empat periode uji tetap.
