@@ -4,6 +4,8 @@ from pathlib import Path
 import pandas as pd
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
+if not (DATA_DIR / "forecast.csv").is_file():
+    DATA_DIR = DATA_DIR.parent
 SHIFTS = ["Pagi", "Siang", "Malam"]
 DAY_NAMES = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
 
