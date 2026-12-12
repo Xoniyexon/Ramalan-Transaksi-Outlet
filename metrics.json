@@ -1,0 +1,102 @@
+{
+  "selected": "rata_outlet",
+  "source": "https://doi.org/10.17632/kcgf45y24m.2",
+  "data_start": "2025-01-02",
+  "data_end": "2025-09-30",
+  "weeks": [
+    "2025-09-03",
+    "2025-09-10",
+    "2025-09-17",
+    "2025-09-24"
+  ],
+  "models": [
+    {
+      "key": "minggu_sebelumnya",
+      "label": "Minggu sebelumnya",
+      "kind": "Baseline",
+      "mae_validation": 2.49805900621118,
+      "mae_hour": 2.159937888198758,
+      "rmse_hour": 2.833089747171443,
+      "bias_hour": 0.031055900621118012,
+      "mae_shift": 4.753968253968254,
+      "mape_shift": 27.246124106736886
+    },
+    {
+      "key": "rata_outlet",
+      "label": "Rata-rata outlet",
+      "kind": "Baseline",
+      "mae_validation": 1.7451787482418906,
+      "mae_hour": 1.6420663862272373,
+      "rmse_hour": 2.05984899276142,
+      "bias_hour": 0.3279337164841827,
+      "mae_shift": 3.907064802270042,
+      "mape_shift": 24.91744851363798
+    },
+    {
+      "key": "rata_outlet_jam",
+      "label": "Rata-rata outlet–jam",
+      "kind": "Baseline",
+      "mae_validation": 1.7769775490692652,
+      "mae_hour": 1.6704579491042884,
+      "rmse_hour": 2.0938685466454756,
+      "bias_hour": 0.3279337164841826,
+      "mae_shift": 4.015150634186217,
+      "mape_shift": 25.173873882976938
+    },
+    {
+      "key": "rata_outlet_jam_14",
+      "label": "Rata-rata outlet–jam 14 hari",
+      "kind": "Baseline",
+      "mae_validation": 1.9796472937000884,
+      "mae_hour": 1.629103815439219,
+      "rmse_hour": 2.075213398120144,
+      "bias_hour": 0.05900621118012421,
+      "mae_shift": 3.8140589569161,
+      "mape_shift": 22.815022686422743
+    },
+    {
+      "key": "holt_winters",
+      "label": "Holt–Winters",
+      "kind": "Model",
+      "mae_validation": 1.9602205892884554,
+      "mae_hour": 1.610052773306791,
+      "rmse_hour": 2.0824236717732063,
+      "bias_hour": -0.038359732320818546,
+      "mae_shift": 3.9257297820834065,
+      "mape_shift": 22.736537415658418
+    },
+    {
+      "key": "random_forest",
+      "label": "Random Forest",
+      "kind": "Model",
+      "mae_validation": 1.8257042664799537,
+      "mae_hour": 1.6348291292845416,
+      "rmse_hour": 2.0538210159806196,
+      "bias_hour": 0.28095076100237504,
+      "mae_shift": 3.8266005606137723,
+      "mape_shift": 24.716810325617093
+    },
+    {
+      "key": "autoregresi_musiman",
+      "label": "Autoregresi Musiman",
+      "kind": "Model",
+      "mae_validation": 1.8189096624415917,
+      "mae_hour": 1.6976657141152642,
+      "rmse_hour": 2.1273148936519717,
+      "bias_hour": 0.5398100133721017,
+      "mae_shift": 4.391180092228034,
+      "mape_shift": 29.793409637220957
+    },
+    {
+      "key": "ridge_regression",
+      "label": "Ridge Regression",
+      "kind": "Model",
+      "mae_validation": 1.8578405079469347,
+      "mae_hour": 1.6294187062541254,
+      "rmse_hour": 2.058432323867378,
+      "bias_hour": 0.18730676410997438,
+      "mae_shift": 3.762571670801163,
+      "mape_shift": 23.34388137519105
+    }
+  ]
+}
